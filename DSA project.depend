@@ -1,0 +1,183 @@
+# depslib dependency file v1.0
+1765004035 source:c:\users\cheetah\onedrive - higher education commission\sem 3\dsa\dsa sem project\dsa project\main.cpp
+	<iostream>
+
+1764659469 source:c:\users\cheetah\onedrive - higher education commission\sem 3\dsa\dsa sem project\dsa project\src\queue.cpp
+	<iostream>
+	"Queue.h"
+
+1763980496 c:\users\cheetah\onedrive - higher education commission\sem 3\dsa\dsa sem project\dsa project\include\queue.h
+
+1764659469 source:c:\users\cheetah\onedrive - higher education commission\sem 3\dsa\dsa sem project\dsa project\src\list.cpp
+	<iostream>
+	"List.h"
+
+1764659469 c:\users\cheetah\onedrive - higher education commission\sem 3\dsa\dsa sem project\dsa project\include\list.h
+
+1765000076 source:c:\users\cheetah\onedrive - higher education commission\sem 3\dsa\dsa sem project\dsa project\src\tokenizer.cpp
+	"Tokenizer.h"
+
+1765000575 c:\users\cheetah\onedrive - higher education commission\sem 3\dsa\dsa sem project\dsa project\include\tokenizer.h
+	<vector>
+	<string>
+
+1765004036 source:c:\users\ahmad\desktop\dsa project\main.cpp
+	<iostream>
+
+1764659470 source:c:\users\ahmad\desktop\dsa project\src\list.cpp
+	<iostream>
+	"List.h"
+
+1764659470 c:\users\ahmad\desktop\dsa project\include\list.h
+
+1765463873 source:c:\users\ahmad\desktop\dsa project\src\queue.cpp
+	<iostream>
+	"Queue.h"
+	<string>
+
+1765463745 c:\users\ahmad\desktop\dsa project\include\queue.h
+	<string>
+
+1765009412 source:c:\users\ahmad\desktop\dsa project\src\tokenizer.cpp
+	<iostream>
+	"Tokenizer.h"
+	<string>
+	<vector>
+
+1765464902 c:\users\ahmad\desktop\dsa project\include\tokenizer.h
+	<vector>
+	<string>
+
+1765592921 source:c:\users\cheetah\downloads\dsa project (2)\dsa project\main.cpp
+	<iostream>
+	"ExpressionTree.h"
+	"HashTable.h"
+
+1765590087 source:c:\users\cheetah\downloads\dsa project (2)\dsa project\src\list.cpp
+	<iostream>
+	"List.h"
+
+1765587892 c:\users\cheetah\downloads\dsa project (2)\dsa project\include\list.h
+	<string>
+
+1765569593 source:c:\users\cheetah\downloads\dsa project (2)\dsa project\src\queue.cpp
+	<iostream>
+	"Queue.h"
+	<string>
+
+1765569618 c:\users\cheetah\downloads\dsa project (2)\dsa project\include\queue.h
+	"Tokenizer.h"
+	<string>
+
+1765574798 source:c:\users\cheetah\downloads\dsa project (2)\dsa project\src\tokenizer.cpp
+	<iostream>
+	"Tokenizer.h"
+	<string>
+	<vector>
+
+1765573636 c:\users\cheetah\downloads\dsa project (2)\dsa project\include\tokenizer.h
+	<vector>
+	<string>
+
+1765594957 source:c:\users\cheetah\downloads\dsa project (2)\dsa project\src\shuntingyard.cpp
+	"ShuntingYard.h"
+	<iostream>
+	<vector>
+	<string>
+
+1765596113 c:\users\cheetah\downloads\dsa project (2)\dsa project\include\shuntingyard.h
+	"Tokenizer.h"
+	"Queue.h"
+	<string>
+	<stack>
+	<vector>
+
+1765596027 source:c:\users\cheetah\downloads\dsa project (2)\dsa project\src\expressiontree.cpp
+	<iostream>
+	"ExpressionTree.h"
+
+1765596113 c:\users\cheetah\downloads\dsa project (2)\dsa project\include\expressiontree.h
+	"Queue.h"
+	"ShuntingYard.h"
+	<stack>
+	<iostream>
+
+1765592876 c:\users\cheetah\downloads\dsa project (2)\dsa project\include\hashtable.h
+	"List.h"
+	<string>
+	<ExpressionTree.h>
+
+1765595194 source:c:\users\cheetah\downloads\dsa project (2)\dsa project\src\hashtable.cpp
+	"HashTable.h"
+	<string>
+	<iostream>
+	<sstream>
+
+1765622189 source:c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\main.cpp
+	<iostream>
+	<string>
+	<stdexcept>
+	"ExpressionTree.h"
+	"HashTable.h"
+
+1765622189 c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\include\expressiontree.h
+	"Queue.h"
+	"ShuntingYard.h"
+	<stack>
+	<iostream>
+
+1765569620 c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\include\queue.h
+	"Tokenizer.h"
+	<string>
+
+1765573638 c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\include\tokenizer.h
+	<vector>
+	<string>
+
+1765596114 c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\include\shuntingyard.h
+	"Tokenizer.h"
+	"Queue.h"
+	<string>
+	<stack>
+	<vector>
+
+1765592878 c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\include\hashtable.h
+	"List.h"
+	<string>
+	<ExpressionTree.h>
+
+1765587894 c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\include\list.h
+	<string>
+
+1765622337 source:c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\src\expressiontree.cpp
+	<iostream>
+	"ExpressionTree.h"
+	<cmath>
+
+1765595196 source:c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\src\hashtable.cpp
+	"HashTable.h"
+	<string>
+	<iostream>
+	<sstream>
+
+1765590088 source:c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\src\list.cpp
+	<iostream>
+	"List.h"
+
+1765569594 source:c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\src\queue.cpp
+	<iostream>
+	"Queue.h"
+	<string>
+
+1765596114 source:c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\src\shuntingyard.cpp
+	"ShuntingYard.h"
+	<iostream>
+	<vector>
+	<string>
+
+1765574800 source:c:\users\numan\desktop\dsa project ver3\dsa project (2)\dsa project\src\tokenizer.cpp
+	<iostream>
+	"Tokenizer.h"
+	<string>
+	<vector>
+
