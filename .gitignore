@@ -1,0 +1,18 @@
+
+# Compiled executables
+bin/
+*.exe
+
+# Object files
+obj/
+*.o
+
+# Code::Blocks generated dependency file
+*.depend
+
+# Debug symbols
+*.pdb
+
+# Temporary files
+*.tmp
+*.log
